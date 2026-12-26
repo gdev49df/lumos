@@ -60,8 +60,7 @@ header{background:#fffffff0;backdrop-filter:blur(12px);border:0;box-shadow:0 1px
 header img{transition:height .25s}header .apply-top{transition:transform .2s}
 @media(max-width:719px){header.s .apply-top{display:none}header.s img{height:38px}}
 
-.hero{position:relative;overflow:hidden;isolation:isolate;padding:76px 0 68px;--x:78%;--y:18%}
-.hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(420px circle at var(--x) var(--y),#e8c97a4d,transparent 70%)}
+.hero{position:relative;overflow:hidden;isolation:isolate;padding:76px 0 68px}
 .hero{background:linear-gradient(165deg,#13204fb8 0%,#13204fe6 55%,#0e1738 100%),url(https://www.lumosglobaleducation.com/images/hero.jpg) center/cover}
 .hero h1{letter-spacing:-.01em}
 .hero h1::after{content:"";display:block;width:96px;height:3px;margin-top:22px;background:linear-gradient(90deg,var(--g),transparent)}
